@@ -1,0 +1,26 @@
+{
+  "languages": ["ar", "en", "fr"],
+  "target_token_ratios": {
+    "ar": 0.4,
+    "en": 0.3,
+    "fr": 0.3
+  },
+  "train_fraction": 0.95,
+  "validation_fraction": 0.05,
+  "seed": 2026,
+  "minimum_language_confidence": 0.65,
+  "minimum_arabic_register_confidence": 0.8,
+  "arabic_register_statuses": ["fusha", "dialect", "uncertain"],
+  "uncertain_arabic_policy": "review",
+  "oversize_policy": "exclude",
+  "deduplication": {
+    "exact": true,
+    "near": false
+  },
+  "normalization": {
+    "unicode": "NFC_for_dedup_key_only",
+    "preserve_original_text": true,
+    "preserve_diacritics": true,
+    "preserve_arabic_letter_variants": true
+  }
+}

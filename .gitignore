@@ -1,0 +1,39 @@
+# Keep source, manifests, and metadata in Git; keep corpus payloads out.
+data/raw/
+data/interim/
+data/processed/
+data/sources/raw/
+data/sources/downloads/
+
+# Common bulk-export formats under the metadata-bearing sources directory.
+data/sources/*.json
+data/sources/**/*.json
+!data/sources/registry.json
+!data/sources/license_registry.json
+data/sources/*.jsonl
+data/sources/*.ndjson
+data/sources/*.csv
+data/sources/*.tsv
+data/sources/*.txt
+data/sources/*.xml
+data/sources/*.xml.bz2
+data/sources/*.json.gz
+data/sources/*.json.zst
+data/sources/*.gz
+data/sources/*.bz2
+data/sources/*.zst
+data/sources/*.zip
+data/sources/*.7z
+data/sources/*.tar
+data/sources/*.tar.gz
+data/sources/*.parquet
+data/sources/*.arrow
+data/sources/*.sqlite
+data/sources/*.db
+data/sources/*.dump.json
+data/sources/*.snapshot.json
+
+# Python-generated files.
+__pycache__/
+*.py[cod]
+.pytest_cache/
